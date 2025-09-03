@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ha">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Girki Adon Mace</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #f4f4f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    header h1 {
+      margin: 0;
+    }
+    .container {
+      padding: 20px;
+    }
+    #searchBar {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #333;
+      font-size: 24px;
+      border-bottom: 2px solid #4CAF50;
+      padding-bottom: 5px;
+    }
+    .recipe {
+      background-color: white;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+      padding: 15px;
+    }
+    .recipe img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    .recipe h3 {
+      color: #333;
+      font-size: 20px;
+      margin: 10px 0;
+    }
+    .recipe h4 {
+      color: #4CAF50;
+      font-size: 18px;
+    }
+    .recipe ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    .recipe ul li {
+      margin: 5px 0;
+    }
+    .favorite {
+      color: #ccc;
+      cursor: pointer;
+    }
+    .favorite.active {
+      color: #ff6347;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Girki Adon Mace</h1>
+  <p>Shafin girke-girke na Hausa don Matar Najeriya</p>
+</header>
+
+<div class="container">
+  <input type="text" id="searchBar" placeholder="Nemo girki...">
+
+  <!-- Soups Section -->
+  <section id="soups">
+    <h2>Miyaa (Soups)</h2>
+
+    <!-- Jollof Rice -->
+    <div class="recipe">
+      <span class="favorite">&#10084;</span>
+      <h3>Jollof Rice</h3>
+      <img src="https://zenaskitchen.com/my-mums-jollof-rice/" alt="Jollof Rice">
+      <h4>Kayan Hadi:</h4>
+      <ul>
+        <li>Shinkafa – 2 kofuna</li>
+        <li>Tomati – 3</li>
+        <li>Albasa – 1</li>
+        <li>Mai – 3 cokali</li>
+        <li>Gishiri da yaji – gwargwadon dandano</li>
+      </ul>
+      <h4>Yadda Ake Yi:</h4>
+      <ul>
+        <li>Soak shinkafa na awa 30, sannan a wanke.</li>
+        <li>Soya albasa da tomati a cikin mai har sai sun dahu.</li>
+        <li>Daɗa shinkafa, gishiri da yaji, a dafa har ta yi laushi.</li>
+      </ul>
+    </div>
+
+    <!-- Tuwo Shinkafa -->
+    <div class="recipe">
+      <span class="favorite">&#10084;</span>
+      <h3>Tuwo Shinkafa</h3>
+      <img src="https://www.pinterest.com/pin/rice-tuwo-tuwo-shinkafa--234961305548557444/" alt="Tuwo Shinkafa">
+      <h4>Kayan Hadi:</h4>
+      <ul>
+        <li>Shinkafa – 2 kofuna</li>
+        <li>Ruwa – 4 kofuna</li>
+        <li>Gishiri – kadan</li>
+      </ul>
+      <h4>Yadda Ake Yi:</h4>
+      <ul>
+        <li>Wanke shinkafa, sannan a dafa shi da ruwa har sai ya yi laushi.</li>
+        <li>Markada shi har sai ya yi laushi sosai.</li>
+        <li>Daɗa gishiri, a ci da miya.</li>
+      </ul>
+    </div>
+
+    <!-- Miyan Kuka -->
+    <div class="recipe">
+      <span class="favorite">&#10084;</span>
+      <h3>Miyan Kuka</h3>
+      <img src="https://www.zenaskitchen.com/wp-content/uploads/2023/02/Miyan-Kuka.jpg" alt="Miyan Kuka">
+      <h4>Kayan Hadi:</h4>
+      <ul>
+        <li>Farin kuka – 2 cokali</li>
+        <li>Nama – 200g</li>
+        <li>Albasa – 1</li>
+        <li>Mai – 2 cokali</li>
+        <li>Gishiri da yaji – gwargwadon dandano</li>
+      </ul>
+      <h4>Yadda Ake Yi:</h4>
+      <ul>
+        <li>Soya albasa da nama a cikin mai har sai sun dahu.</li>
+        <li>Daɗa ruwa, a dafa na minti 10.</li>
+        <li>Markada kuka da ruwa, a daɗa a cikin miya, a dafa har ta yi laushi.</li>
+      </ul>
+    </div>
+
+    <!-- Waina -->
+    <div class="recipe">
+      <span class="favorite">&#10084;</span>
+      <h3>Waina</h3>
+      <img src="https://www.facebook.com/dejiodulesi/posts/750653340384075/" alt="Waina">
+      <h4>Kayan Hadi:</h4>
+      <ul>
+        <li>Shinkafa – 2 kofuna</li>
+        <li>Yisti – 1 cokali</li>
+        <li>Ruwa – 3 kofuna</li>
+        <li>Gishiri – kadan</li>
+      </ul>
+      <h4>Yadda Ake Yi:</h4>
+      <ul>
+        <li>Wanke shinkafa, a dafa har ta yi laushi.</li>
+        <li>Markada ta, a daɗa yisti, a barshi na awa 2.</li>
+        <li>Gasa a cikin tanda ko a soyawa a mai har ta yi zinariya.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Snacks Section -->
+  <section id="snacks">
+    <h2>Kayan Ciye-Ciye</h2>
+
+    <!-- Puff-Puff -->
+    <div class="recipe">
+      <span class="favorite">&#10084;</span>
+      <h3>Puff-Puff</h3>
+      <img src="https://www.seriouseats.com/puff-puff-5537120" alt="Puff-Puff">
+      <h4>Kayan Hadi:</h4>
+      <ul>
+        <li>Fulawa – 2 kofuna</li>
+        <li>Sukari – 2 cokali</li>
+        <li>Yisti – 1 cokali</li>
+        <li>Ruwan zafi – 1 kofin</li>
+        <li>Mai – don soyawa</li>
+      </ul>
+      <h4>Yadda Ake Yi:</h4>
+      <ul>
+        <li>Hada fulawa, yisti, sukari da ruwan zafi.</li>
+        <li>Barshi ya tashi na minti 30.</li>
+        <li>Yi kwai-kwai, soya a mai zafi har ya zama zinariya.</li>
+      </ul>
+    </div>
+
+    <!-- Chin-Chin -->
+    <div class="recipe">
+      <span class="favorite">&#10084;</span>
+      <h3>Chin-Chin</h3>
+      <img src="https://www.pinterest.com/pin/nigerian-chin-chin-in-a-plastic-jar--397231629649204124/" alt="Chin-Chin">
+      <h4>Kayan Hadi:</h4>
+      <ul>
+        <li>Fulawa – 2 kofuna</li>
+        <li>Sukari – 3 cokali</li>
+        <li>Mai – 3 cokali</li>
+        <li>Kwafi – 1</li>
+      </ul>
+      <h4>Yadda Ake Yi:</h4>
+      <ul>
+        <li>Hada fulawa, sukari, mai da kwafi.</li>
+        <li>Yanka kananan pieces, soya har sun zama zinariya.</li>
+      </ul>
+    </div>
+
+    <!-- Akara -->
+    <div class="recipe">
+      <span class="favorite">&#10084;</span>
+      <h3>Akara</h3>
+      <img src="https://www.gettyimages.com/photos/akara" alt="Akara">
+      <h4>Kayan Hadi:</h4>
+      <ul>
+        <li>Wake – 1 kofin</li>
+        <li>Albasa – 1</li>
+        <li>Attarugu – 2</li>
+        <li>Gishiri – gwargwadon dandano</li>
+        <li>Mai – don soyawa</li>
+      </ul>
+      <h4>Yadda Ake Yi:</h4>
+     0<ul>
+        <li>Markada wake da albasa da attarugu.</li>
+        <li>Daɗa gishiri, soya a mai har sun zama zinariya.</li>
+      </ul>
+    </div>
+
+    <!-- Masara Roasted -->
+    <div class="recipe">
+      <span class="favorite">&#10084;</span>
+      <h3>Masara Roasted</h3>
+      <img src="https://www.instagram.com/p/BatSSzWh-sk/" alt="Masara Roasted">
+      <h4>Kayan Hadi:</h4>
+      <ul>
+        <li>Masara – 4 pieces</li>
+        <li>Gishiri – kadan</li>
+      </ul>
+      <h4>Yadda Ake Yi:</h4>
+      <ul>
+        <li>Saka masara a kan wuta ko tanda har sai ta yi launin zinariya.</li>
+        <li>Sauya lokaci-lokaci don kada ta kone.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Drinks & Desserts -->
+  <section id="drinks">
+    <h2>Shaye-shaye & Kayan zaki</h2>
+
+    <!-- Fura da Nono -->
+    <div class="recipe">
+      <span class="favorite">&#10084;</span>
+      <h3>Fura da Nono</h3>
+      <img src="https://www.zenaskitchen.com/wp-content/uploads/2023/02/Fura-da-Nono.jpg" alt="Fura da Nono">
+      <h4>Kayan Hadi:</h4>
+      <ul>
+        <li>Fura – 1 kofin</li>
+        <li>Nono – 1 kofin</li>
+        <li>Sukari – 2 cokali</li>
+      </ul>
+      <h4>Yadda Ake Yi:</h4>
+      <ul>
+        <li>Hada fura da nono da sukari.</li>
+        <li>Motsa har sai sun hade sosai.</li>
+        <li>A sha da sanyi.</li>
+      </ul>
+    </div>
+
+    <!-- Kunun Aya -->
+    <div class="recipe">
+      <span class="favorite">&#10084;</span>
+      <h3>Kunun Aya</h3>
+      <img src="https://www.zenaskitchen.com/wp-content/uploads/2023/02/Kunun-Aya.jpg" alt="Kunun Aya">
+      <h4>Kayan Hadi:</h4>
+      <ul>
+        <li>Hatsi Aya – 1 kofin</li>
+        <li>Ruwa – 2 kofuna</li>
+        <li>Sukari – gwargwadon dandano</li>
+      </ul>
+      <h4>Yadda Ake Yi:</h4>
+      <ul>
+        <li>Markada hatsi Aya da ruwa har sai ya yi laushi.</li>
+        <li>Tsane ruwa kadan, daɗa sukari.</li>
+        <li>A sha da sanyi ko zafi.</li>
+      </ul>
+    </div>
+
+    <!-- Kunu Masara -->
+    <div class="recipe">
+      <span class="favorite">&#10084;</span>
+      <h3>Kunu Masara</h3>
+      <img src="https://www.zenaskitchen.com/wp-content/uploads/2023/02/Kunu-Masara.jpg" alt="Kunu Masara">
+      <h4>Kayan Hadi:</h4>
+      <ul>
+        <li>Masara – 1 kofin</li>
+        <li>Ruwa – 3 kofuna</li>
+        <li>Sukari – gwargwadon dandano</li>
+      </ul>
+      <h4>Yadda Ake Yi:</h4>
+      <ul>
+        <li>Soak masara na awa 2, markada da ruwa.</li>
+        <li>Daɗa sukari, a dahu kadan.</li>
+        <li>A sha da sanyi ko zafi.</li>
+      </ul>
+    </div>
+
+    <!-- Waina da Zuma -->
+    <div class="recipe">
+      <span class="favorite">&#10084;</span>
+      <h3>Waina da Zuma</h3>
+      <img src="https://www.zenaskitchen.com/wp-content/uploads/2023/02/Waina-da-Zuma.jpg" alt="Waina da Zuma">
+      <h4>Kayan Hadi:</h4>
+      <ul>
+        <li>Fulawa – 1 kofin</li>
+        <li>Yisti – 1 cokali</li>
+        <li>Ruwan zafi – ½ kofin</li>
+        <li>Zuma – 2 cokali</li>
+      </ul>
+      <h4>Yadda Ake Yi:</h4>
+      <ul>
+        <li>Hada fulawa, yisti da ruwan zafi, barshi ya tashi.</li>
+        <li>Gasa a tanda ko mai kadan, sannan a yayyafa zuma.</li>
+        <li>A ci da zafi.</li>
+      </ul>
+    </div>
+
+  </section>
+
+</div>
+
+<footer>
+  © 2025 Girki Adon Mace – Duk haƙƙin mallaka
+</footer>
+
+<script>
+  // SEARCH FUNCTIONALITY
+  const searchBar = document.getElementById('searchBar');
+  searchBar.addEventListener('keyup', function() {
+    const query = this.value.toLowerCase();
+    const recipes = document.querySelectorAll('.recipe');
+    recipes.forEach(recipe => {
+      const title = recipe.querySelector('h3').textContent.toLowerCase();
+      const ingredients = recipe.querySelector('ul').textContent.toLowerCase();
+      if(title.includes(query) || ingredients.includes(query)){
+        recipe.style.display = '';
+      } else {
+        recipe.style.display = 'none';
+      }
+    });
+  });
+
+  // FAVORITE FUNCTIONALITY
+  const favorites = document.querySelectorAll('.favorite');
+  favorites.forEach(fav => {
+    fav.addEventListener('click', function() {
+      this.classList.toggle('active');
+    });
+  });
+</script>
+
+</body>
+</html>
